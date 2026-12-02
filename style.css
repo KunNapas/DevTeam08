@@ -1,0 +1,165 @@
+
+/* ตั้งค่าทุกองค์ประกอบ */
+* {
+    box-sizing: border-box;
+}
+
+/* พื้นหลังเว็บไซต์ */
+body {
+    margin: 0;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    background: #ffeadc;
+    color: #333;
+}
+
+/* กรอบฟอร์มตรงกลาง */
+.container {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 22px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border-top: 4px solid #ff5722;
+    box-shadow: 0 6px 18px rgba(120, 70, 40, 0.15);
+}
+
+/* หัวข้อ */
+h1 {
+    text-align: center;
+    color: #ff5722;
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0 0 3px;
+}
+
+h2 {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin: 12px 0 22px;
+    font-weight: normal;
+}
+
+/* ป้ายกำกับ */
+label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+/* ช่องกรอกข้อมูล */
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #e5dcd7;
+    border-radius: 6px;
+    background: #fffaf7;
+    font-size: 11px;
+    outline: none;
+}
+
+/* เอฟเฟกต์ช่องกรอก */
+input:focus,
+select:focus {
+    border-color: #ff7043;
+    box-shadow: 0 0 5px rgba(255, 87, 34, 0.2);
+}
+
+/* ระยะห่างแต่ละช่อง */
+.form-group {
+    margin-bottom: 14px;
+}
+
+/* ช่องอายุ */
+.age-box {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.age-box input {
+    flex: 1;
+    min-width: 0;
+}
+
+.age-box span {
+    font-size: 11px;
+}
+
+/* ตัวเลือกเพศ */
+.gender {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.gender label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.gender input {
+    accent-color: #ff5722;
+}
+
+/* ปุ่ม */
+.buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ปุ่มส่งใบสมัคร */
+.submit-btn {
+    background: #ff5722;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #e64a19;
+}
+
+/* ปุ่มยกเลิก */
+.reset-btn {
+    background: #eeeeee;
+    color: #555;
+}
+
+.reset-btn:hover {
+    background: #dddddd;
+}
+
+/* ข้อความด้านล่าง */
+.footer {
+    text-align: center;
+    color: #999;
+    font-size: 10px;
+    margin-top: 18px;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 400px) {
+    .container {
+        max-width: 320px;
+    }
+}
